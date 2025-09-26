@@ -1,0 +1,105 @@
+.Registration {
+    display: flex;
+    height: 100vh;
+    gap: 174px;
+    align-items: center;
+}
+
+.Registration_right {
+    display: flex;
+    flex-direction: column;
+    gap: 46px;
+}
+
+
+.Cover_png {
+    width: auto;
+    height: 100vh;
+    max-width: 948px;
+
+}
+
+.Registration_title {
+    font-weight: 600;
+    font-size: 42px;
+    color: #10151F;
+}
+
+.Input_data {
+    width: 544px;
+    height: 40px;
+    border: 1px solid #D0D5DD;
+    border-radius: 8px;
+    padding: 0 10px;
+}
+
+.Photo_guide {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 16px;
+}
+
+.My_form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.Password_input {
+    position: relative;
+    
+}
+
+.View {
+    position: absolute;
+    right: 12px;
+    top: 14px;
+}
+
+.Submit_register {
+    width: 544px;
+    height: 40px;
+    background: #FF4000;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    color: #FFFFFF;
+}
+
+.Already_login {
+    color: #FF4000;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.Already_member {
+    color: #3E424A;
+}
+
+.Already_flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.Submit_flex {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 22px;
+}
+
+.Server_error {
+    color: #FF4000;
+    font-size: 12px;
+}
+
+.input_data_container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
